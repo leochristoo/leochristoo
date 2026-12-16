@@ -1,36 +1,36 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:030711,50:0a192f,100:112240&text=LEONARDO%20CHRISTO&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%C2%B7%20HealthTech&descAlignY=55&descSize=20"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:030711,50:0a192f,100:112240&text=LEONARDO%20CHRISTO&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Full%20Stack%20J%C3%BAnior%20%C2%B7%20Healthtech&descAlignY=55&descSize=20"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;PHP+%7C+Laravel+%7C+React+%7C+TypeScript;AI-assisted+development+with+Claude+Code;QA+background+%7C+Porto+Alegre%2C+BR"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Desenvolvedor+Full+Stack+J%C3%BAnior;PHP+%7C+Laravel+%7C+React+%7C+TypeScript;Desenvolvimento+com+IA+(Claude+Code);Background+em+QA+%7C+Porto+Alegre%2C+RS"/>
 
 </div>
 
 ---
 
-## About me
+## Sobre mim
 
-Full Stack Developer at **Boxifarma**, a healthtech that prepares medication for nursing homes and clinics in Brazil. Behind every feature there is an elderly patient who needs the right medication at the right time.
+Desenvolvedor Full Stack Júnior na **Boxifarma**, healthtech que prepara a medicação de residenciais geriátricos e clínicas. Por trás de cada funcionalidade há um idoso que precisa receber o medicamento certo, na hora certa.
 
-Before moving to development, I was the company's only QA for over a year. I still test everything I ship.
+Antes de ir para o desenvolvimento, fui o único QA da empresa por mais de um ano. Continuo testando tudo o que publico.
 
-## What I've built
+## O que eu construí
 
-- **Prescription management:** the module where the pharmacy tracks digital prescriptions, requests prescriptions from nursing homes, reads uploaded prescriptions with AI and validates digital signatures.
-- **Production pipeline:** redesigned the kanban, added an alert for days without medication or with a doubled dose, and started measuring how long each patient stays in each stage.
-- **Robot integration:** screen that generates the GS1 DataMatrix codes read by the production robot.
-- **Security:** found and fixed screens that exposed patient data across customers.
-- **HR module** built from scratch, and the prescriptions screen of the doctors' app in React and TypeScript.
+- **Gestão de Receitas:** o módulo em que a farmácia acompanha as receitas digitais, pede receitas aos residenciais, lê com IA a receita enviada e valida a assinatura digital.
+- **Esteira de produção:** redesenhei o kanban, criei o aviso de dias sem medicamento ou com dose em dobro e passei a medir o tempo de cada paciente em cada etapa.
+- **Integração com o robô de produção:** tela que gera o código GS1 DataMatrix lido pelo robô.
+- **Segurança:** encontrei e corrigi telas que mostravam dados de pacientes de outro cliente.
+- **Módulo de RH** construído do zero e a tela de receitas do app dos médicos em React e TypeScript.
 
-In 6 months as a developer: **46 production releases, 90+ merged deliveries and 1,000+ automated tests**. This work lives in the company's private repositories, so it doesn't show up in my public activity.
+Em 6 meses como dev: **46 releases em produção, mais de 90 entregas e mais de 1.000 testes automatizados**. Esse trabalho fica nos repositórios privados da empresa, por isso não aparece na minha atividade pública.
 
-## How I work
+## Como eu trabalho
 
-- **Stack:** PHP and Laravel, MySQL, REST APIs and JavaScript. React and TypeScript on the doctors' app.
-- **AI agents:** I work with Claude Code, split the work between agents, keep a memory of the project's decisions, and review and test everything before shipping.
-- **QA mindset:** functional, regression and exploratory testing in the browser, data checks with SQL and automated tests with PHPUnit.
+- **Stack:** PHP e Laravel, MySQL, APIs REST e JavaScript. No app dos médicos, React e TypeScript.
+- **Agentes de IA:** trabalho com o Claude Code, divido o trabalho entre os agentes, mantenho a memória das decisões do projeto e reviso e testo tudo antes de publicar.
+- **Olhar de QA:** testes funcionais, de regressão e exploratórios no navegador, conferência dos dados com SQL e testes automatizados com PHPUnit.
 
-## Tech stack
+## Tecnologias
 
 <div align="center">
 
@@ -38,7 +38,7 @@ In 6 months as a developer: **46 production releases, 90+ merged deliveries and 
 
 </div>
 
-## Contact
+## Contato
 
 <div align="center">
 
