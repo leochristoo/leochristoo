@@ -37,7 +37,7 @@
 ## <img src="profile/title-atividade.svg" width="880" alt="04 / Atividade" />
 
 <p align="center">
-  <img src="profile/stats.svg" width="880" alt="486 commits, 46 releases em produção, mais de 90 entregas, 6 meses como dev" />
+  <img src="profile/stats.svg" width="880" alt="486 commits, 46 releases em produção, mais de 80 entregas, mais de 700 testes automatizados" />
 </p>
 <p align="center">
   <img src="profile/heatmap.svg" width="880" alt="Calendário de commits por dia de julho a dezembro de 2026" />
