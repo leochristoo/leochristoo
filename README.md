@@ -4,8 +4,8 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/leonardo-christo-098243247/"><img src="https://img.shields.io/badge/LINKEDIN-15181d?style=for-the-badge&logo=linkedin&logoColor=f5a524" alt="LinkedIn" /></a>
-<a href="mailto:leonardochristodev@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-f5a524?style=for-the-badge&logo=gmail&logoColor=0f1115" alt="E-mail" /></a>
+<a href="https://www.linkedin.com/in/leonardo-christo-098243247/"><img src="https://img.shields.io/badge/LINKEDIN-112240?style=for-the-badge&logo=linkedin&logoColor=8cb8ff" alt="LinkedIn" /></a>
+<a href="mailto:leonardochristo0@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-8cb8ff?style=for-the-badge&logo=gmail&logoColor=0e1d33" alt="E-mail" /></a>
 
 </div>
 
@@ -56,6 +56,6 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/leonardo-christo-098243247/">LinkedIn</a> ·
-<a href="mailto:leonardochristodev@gmail.com">E-mail</a>
+<a href="mailto:leonardochristo0@gmail.com">E-mail</a>
 
 </div>
